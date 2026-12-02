@@ -1,16 +1,16 @@
 {
-  "version": "2.3.11",
-  "notes": "2.3.11 \u2014 Xylem: amplifier standby is no longer treated as a fault; one smooth mute per settings change; Ethernet-board pins",
+  "version": "2.3.12",
+  "notes": "2.3.12 \u2014 Xylem: settings can be saved into the amplifier's own memory (boards wired for it); the amplifier's memory is read to identify its program; an unfinished memory write is finished when the amplifier returns",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.11/xscace_bridge-esp32-eth-2.3.11.bin",
-      "sha256": "8472c871f7852bdf70f06968f2efb10afa9ea94e468304e5e871c74f04a8af41",
-      "size": 2543168
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.12/xscace_bridge-esp32-eth-2.3.12.bin",
+      "sha256": "2fa4bcc849c863eed0af53081c7c357390d4a3f98aa2d2478d77163a7d4b8a12",
+      "size": 2573568
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.11/xscace_bridge-esp32-tdisplay-2.3.11.bin",
-      "sha256": "e4d9fe55c791fb3cb38aaadbf3cce626fa16993e6e7f52da56e910a6bc93fb4e",
-      "size": 2423408
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.12/xscace_bridge-esp32-tdisplay-2.3.12.bin",
+      "sha256": "1abd716d6afe2625705087b03a15ee2cdad065dab192bfc117ec865a0d264aee",
+      "size": 2453520
     }
   }
 }
