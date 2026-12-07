@@ -1,16 +1,16 @@
 {
-  "version": "2.3.12",
-  "notes": "2.3.12 \u2014 Xylem: settings can be saved into the amplifier's own memory (boards wired for it); the amplifier's memory is read to identify its program; an unfinished memory write is finished when the amplifier returns",
+  "version": "2.3.14",
+  "notes": "2.3.14 \u2014 Xylem: settings can also be saved into amplifiers running the 2-channel and 4-channel programs; a power cut during a save no longer leaves the amplifier silent",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.12/xscace_bridge-esp32-eth-2.3.12.bin",
-      "sha256": "2fa4bcc849c863eed0af53081c7c357390d4a3f98aa2d2478d77163a7d4b8a12",
-      "size": 2573568
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.14/xscace_bridge-esp32-eth-2.3.14.bin",
+      "sha256": "d5a4cfb2223fc67086bb931265ad044d43b8f1f239743b39c31f46adf9e046e1",
+      "size": 2575504
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.12/xscace_bridge-esp32-tdisplay-2.3.12.bin",
-      "sha256": "1abd716d6afe2625705087b03a15ee2cdad065dab192bfc117ec865a0d264aee",
-      "size": 2453520
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.14/xscace_bridge-esp32-tdisplay-2.3.14.bin",
+      "sha256": "9eec847cc21d6510ee067af93162ef93b30f388049c596c446b4116ad7c8b1ac",
+      "size": 2455424
     }
   }
 }
