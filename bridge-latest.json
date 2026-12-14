@@ -1,16 +1,16 @@
 {
-  "version": "2.3.15",
-  "notes": "2.3.15 — Xylem: no more short buzz when an app connects or opens the device settings",
+  "version": "2.3.16",
+  "notes": "2.3.16 — Xylem: 4-channel rear limiter, steadier Wi-Fi, mute and volume commands",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.15/xscace_bridge-esp32-eth-2.3.15.bin",
-      "sha256": "07fc7902cec3716279cad388b869d21bacca635c5443535cb9df62a36f163e99",
-      "size": 2576032
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.16/xscace_bridge-esp32-eth-2.3.16.bin",
+      "sha256": "192949b21198a003b5f8d982d199b26eef106ea4cb97987393e3a82dc7202895",
+      "size": 2610240
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.15/xscace_bridge-esp32-tdisplay-2.3.15.bin",
-      "sha256": "576acfe18f9afe555cac646be48ccd87e57fa9be777f4ea6c9d446142f9cda19",
-      "size": 2455952
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.16/xscace_bridge-esp32-tdisplay-2.3.16.bin",
+      "sha256": "6d49c66d0542a924842a82b4ec52cc8df0f8ff9ab39628d8a35ab19cb3dc6479",
+      "size": 2489936
     }
   }
 }
