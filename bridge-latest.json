@@ -1,16 +1,16 @@
 {
-  "version": "2.3.16",
-  "notes": "2.3.16 — Xylem: 4-channel rear limiter, steadier Wi-Fi, mute and volume commands",
+  "version": "2.3.17",
+  "notes": "2.3.17 — Xylem: an amplifier with no Wi-Fi set up shows its program again",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.16/xscace_bridge-esp32-eth-2.3.16.bin",
-      "sha256": "192949b21198a003b5f8d982d199b26eef106ea4cb97987393e3a82dc7202895",
-      "size": 2610240
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.17/xscace_bridge-esp32-eth-2.3.17.bin",
+      "sha256": "ecf51259a35879f8bba253e6b9d14deba7d5ee24040c5ec50cdaf0bbd28cadba",
+      "size": 2610400
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.16/xscace_bridge-esp32-tdisplay-2.3.16.bin",
-      "sha256": "6d49c66d0542a924842a82b4ec52cc8df0f8ff9ab39628d8a35ab19cb3dc6479",
-      "size": 2489936
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.17/xscace_bridge-esp32-tdisplay-2.3.17.bin",
+      "sha256": "014f34761ecdd3bf216eac72a712ce0a91e1d883367ba546398c3bb48bb65d7b",
+      "size": 2490096
     }
   }
 }
