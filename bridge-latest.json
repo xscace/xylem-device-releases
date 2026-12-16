@@ -1,16 +1,16 @@
 {
-  "version": "2.3.21",
-  "notes": "2.3.21 — Xylem: an amplifier updates itself reliably again; Bluetooth setup stays open for five minutes after power-on, with or without the network cable; the app's update check no longer holds up the amplifier",
+  "version": "2.3.22",
+  "notes": "2.3.22 — Xylem: sound is there right after power-on (the amplifier no longer starts with half its program); an update that is broken off no longer blocks the controls",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.21/xscace_bridge-esp32-eth-2.3.21.bin",
-      "sha256": "7b5b4fd2adfb7309e24835a44b9d064c0a5b1b45ebdcef6d21dfacc02bc9cd53",
-      "size": 2621696
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.22/xscace_bridge-esp32-eth-2.3.22.bin",
+      "sha256": "5e8d4bbaac506ec14055aa350601806d0b3561403f8ef667ffdecb8c7416a608",
+      "size": 2622256
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.21/xscace_bridge-esp32-tdisplay-2.3.21.bin",
-      "sha256": "f02f62fd689930adc8582b8779a299a025c41e2da184bdccbd5aec849eb33d89",
-      "size": 2501776
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.22/xscace_bridge-esp32-tdisplay-2.3.22.bin",
+      "sha256": "9ca24793df102f3e21adb2371b24017b738a3f9addaefc2fc6e64b55fa2865f9",
+      "size": 2502352
     }
   }
 }
