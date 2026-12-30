@@ -1,16 +1,16 @@
 {
-  "version": "2.3.22",
-  "notes": "2.3.22 — Xylem: sound is there right after power-on (the amplifier no longer starts with half its program); an update that is broken off no longer blocks the controls",
+  "version": "2.3.24",
+  "notes": "2.3.24 \u2014 Xylem: corrected 4-channel program (pick 4-channel in the service settings); final speaker settings for Bonsai, Cane, Acacia 6 and Acacia 10",
   "boards": {
     "esp32-eth": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.22/xscace_bridge-esp32-eth-2.3.22.bin",
-      "sha256": "5e8d4bbaac506ec14055aa350601806d0b3561403f8ef667ffdecb8c7416a608",
-      "size": 2622256
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.24/xscace_bridge-esp32-eth-2.3.24.bin",
+      "sha256": "d023972ca6587dbc1d4c885e478de9dc16c66f5d538414b58373cc8283fab3c3",
+      "size": 2744416
     },
     "esp32-tdisplay": {
-      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.22/xscace_bridge-esp32-tdisplay-2.3.22.bin",
-      "sha256": "9ca24793df102f3e21adb2371b24017b738a3f9addaefc2fc6e64b55fa2865f9",
-      "size": 2502352
+      "url": "https://github.com/xscace/xylem-device-releases/releases/download/bridge-v2.3.24/xscace_bridge-esp32-tdisplay-2.3.24.bin",
+      "sha256": "6e8720ff7f9f3072c4b2d69e2594c762238687f06ce325264b0ebc3dd439f1c0",
+      "size": 2624720
     }
   }
 }
